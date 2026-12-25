@@ -172,7 +172,10 @@ function Contact() {
     <footer className="contact" id="contact">
       <div className="wrap">
         <h2>Have a project or a role in mind?</h2>
-        <a className="email" href={`mailto:${person.email}`}>{person.email}</a>
+        <div className="reach">
+          <a href={`mailto:${person.email}`}>{person.email}</a>
+          <a href={`tel:${person.phone.replaceAll(' ', '')}`}>{person.phone}</a>
+        </div>
         <nav className="contact-links" aria-label="Contact links">
           <a href={person.whatsapp} {...external}>WhatsApp</a>
           <a href={person.linkedin} {...external}>LinkedIn</a>

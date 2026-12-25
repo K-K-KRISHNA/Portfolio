@@ -5,6 +5,7 @@ export const person = {
   fullName: 'Kanaka Krishna Keerti',
   experience: '3.5+ years', // keep this the same as the resume
   email: 'kanakakrishnakeerthi@gmail.com',
+  phone: '+91 77310 24709',
   whatsapp: 'https://wa.me/917731024709',
   linkedin: 'https://www.linkedin.com/in/krishna-k-k/',
   github: 'https://github.com/K-K-KRISHNA',
