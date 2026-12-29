@@ -63,8 +63,7 @@ function Hero() {
   return (
     <section className="hero wrap" id="top">
       <div>
-        <p className="status">Open to freelance and full-time work</p>
-        <h1>I build fast, modern web apps with <em>React</em></h1>
+        <h1>I build full stack web apps with <em>React and Node.js</em></h1>
         <p className="lead">
           I’m {person.fullName}, a full stack MERN developer with {person.experience} of experience, now also working with AI tools and cloud deployments.
         </p>
