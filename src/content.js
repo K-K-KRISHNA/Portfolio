@@ -116,7 +116,7 @@ export const jobs = [
   {
     company: 'Aditya Degree College and Srinivas Academy, Tuni',
     role: 'Mathematics Lecturer and Technical Trainer',
-    dates: '2019 to 2023',
+    dates: '2020 to 2023',
     points: ['Taught Mathematics to degree students, and trained students in MS Office, C and Java.'],
   },
 ]
